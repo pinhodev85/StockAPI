@@ -1,0 +1,8 @@
+﻿namespace StockAPI.Domain;
+
+public class Category
+{
+    public int CategoryId { get; set; }
+    public string CategoryName { get; set; }
+    public bool CategoryIsActive { get; set; }
+}
