@@ -8,4 +8,6 @@ public class Product
     public double Price { get; set; }
     public int QuantityStock { get; set; }
     public DateTime RegistrationDate { get; set; }
+
+    public Category Category { get; set; }
 }
